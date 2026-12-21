@@ -1,0 +1,6 @@
+{
+  "name": "ULTRON AI",
+  "description": "Advanced Android AI Assistant powered by Google Gemini with voice commands, screen understanding, Keystore encryption, and offline mode.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
